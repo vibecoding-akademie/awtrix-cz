@@ -1,3 +1,16 @@
+diff --git a/platformio.ini b/platformio.ini
+index 8d6da58..b3053c0 100644
+--- a/platformio.ini
++++ b/platformio.ini
+@@ -20,7 +20,7 @@ monitor_filters = esp32_exception_decoder
+ lib_deps = 
+ 	bblanchon/ArduinoJson@^6.20.0
+ 	evert-arias/EasyButton@2.0.1
+-	fastled/FastLED@^3.6.0
++	fastled/FastLED@3.6.0
+ 	marcmerlin/FastLED NeoMatrix@^1.2
+ 	knolleary/PubSubClient@^2.8
+ 	densaugeo/base64@^1.4.0
 diff --git a/src/AwtrixFont.h b/src/AwtrixFont.h
 index 7c2f85c..e824354 100644
 --- a/src/AwtrixFont.h

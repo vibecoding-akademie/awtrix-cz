@@ -11,6 +11,7 @@ Vychází z AWTRIX 3 verze **0.98**. Všechny zásluhy za AWTRIX patří [Bluefo
 - Nová písmena zabírají místa po málo používaných znacích latin-1: Ç → Č, Ð → Ď, Ë → Ě, Ñ → Ň, Ò → Ř, Å → Š, Õ → Ť, Ù → Ů, Î → Ž. Tyto původní znaky proto hodiny už nezobrazí.
 - **Aktualizace** (`/api/doupdate`, MQTT `<prefix>/doupdate`) stahují `version` a `firmware/ulanzi/firmware.bin` z tohoto repozitáře místo z upstreamu.
 - Verze se hlásí jako `0.98-cz1`.
+- **FastLED je zafixovaný na 3.6.0.** AWTRIX 0.98 chce `^3.6.0` a PlatformIO dnes stáhne 3.10, se kterou program hned po startu spadne (Guru Meditation: Cache disabled but cached memory region accessed).
 
 Celá změna je v [patches/awtrix-0.98-czech.patch](patches/awtrix-0.98-czech.patch). Písmo se generuje skriptem [tools/czech_font.py](tools/czech_font.py).
 
